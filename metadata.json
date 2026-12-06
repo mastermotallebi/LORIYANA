@@ -1,0 +1,8 @@
+{
+  "name": "لوریانا بیوتی",
+  "description": "پیش‌نمایش فروشگاه اینترنتی لوریانا بیوتی — پخش آرایشی جوان",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

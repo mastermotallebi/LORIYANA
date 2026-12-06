@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F8F3EE"/>
+  <ellipse cx="200" cy="242" rx="125" ry="18" fill="#E6D8CC" opacity="0.65"/>
+  <!-- Open compact powder case -->
+  <rect x="115" y="138" width="170" height="92" rx="22" fill="#24171F"/>
+  <rect x="122" y="144" width="156" height="80" rx="18" fill="#36222E" stroke="#D4B062" stroke-width="2.5"/>
+  <circle cx="200" cy="184" r="32" fill="#E8C6AE"/>
+  <circle cx="200" cy="184" r="26" fill="#DFB89B"/>
+  <!-- Mirror lid -->
+  <path d="M128 136 L146 66 C149 56 158 50 168 50 L232 50 C242 50 251 56 254 66 L272 136 Z" fill="#24171F" stroke="#D4B062" stroke-width="2.5"/>
+  <path d="M142 128 L156 72 C158 65 164 60 171 60 L229 60 C236 60 242 65 244 72 L258 128 Z" fill="#EDE5DE"/>
+  <path d="M158 118 L188 68" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <!-- Velvet puff beside compact -->
+  <circle cx="88" cy="212" r="24" fill="#F4ECE5" stroke="#D4B062" stroke-width="1.5"/>
+  <path d="M76 212 H100" stroke="#825E18" stroke-width="2" stroke-linecap="round"/>
+  <!-- Wholesale quantity tag -->
+  <rect x="278" y="26" width="96" height="28" rx="8" fill="#24171F"/>
+  <text x="326" y="44" text-anchor="middle" fill="#E2C27A" font-family="sans-serif" font-size="11" font-weight="700">PACK OF 6</text>
+</svg>
